@@ -1,0 +1,19 @@
+[project]
+name = "odinsam-regex"
+description = "One ComfyUI regex node for match, extract, and replace. The output socket follows the operation."
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/odinGitGmail/ComfyUI-Odinsam-RegexNodes"
+"Bug Tracker" = "https://github.com/odinGitGmail/ComfyUI-Odinsam-RegexNodes/issues"
+
+[tool.comfy]
+PublisherId = "odinsam-cn"
+DisplayName = "OdinSam Regex"
+includes = []
